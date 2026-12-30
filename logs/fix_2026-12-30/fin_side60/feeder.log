@@ -1,0 +1,13 @@
+[4406.179] vir0: sensor: vblank=1029 (~60.0 fps) exposure=850 gain=128
+[4406.265] vir1: sensor: vblank=1029 (~60.0 fps) exposure=850 gain=128
+[4406.289] feeder: ready
+[4408.332] vir0: stream start
+[4408.398] vir0: running
+[4408.405] vir1: stream start
+[4408.488] vir1: running
+[4436.327] vir0: 55.76 fps frames=1675 gaps=0 seqback=0 drops=0 err=0 overruns=0 stalls=0 restarts=0 isp_max=5.5ms
+[4436.327] vir1: 55.63 fps frames=1671 gaps=0 seqback=0 drops=0 err=0 overruns=0 stalls=0 restarts=0 isp_max=4.9ms
+[4466.369] vir0: 60.05 fps frames=3479 gaps=0 seqback=0 drops=0 err=0 overruns=0 stalls=0 restarts=0 isp_max=4.4ms
+[4466.369] vir1: 60.05 fps frames=3475 gaps=0 seqback=0 drops=0 err=0 overruns=0 stalls=0 restarts=0 isp_max=3.9ms
+[4474.620] vir0: stream stop (frames=3912 gaps=0 seqback=0 drops=0 err=0 overruns=0 stalls=0 restarts=0)
+[4474.667] vir1: stream stop (frames=3971 gaps=0 seqback=0 drops=0 err=0 overruns=0 stalls=0 restarts=0)

@@ -1,0 +1,5 @@
+# Let group "video" run rk-rawrd-feeder. Members of that group can use the cameras and allocate memory from the
+# system dma heap.
+SUBSYSTEM=="media", GROUP="video", MODE="0660"
+SUBSYSTEM=="video4linux", GROUP="video", MODE="0660"
+SUBSYSTEM=="dma_heap", KERNEL=="system", GROUP="video", MODE="0660"

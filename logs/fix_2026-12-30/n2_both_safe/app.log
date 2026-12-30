@@ -1,0 +1,60 @@
+PV start stage=sideload variant=A fps=60 duration=120.0 warmup=5.0 kms_mode=hdmi1080 out=1920x1080
+KMS: conn=119 crtc=88 plane=56 mode=1920x1080 1920x1080@60 fb=1920x1080 crtc_area=1920x1080
+arm_release_ver: g24p0-00eac0, rk_so_ver: 10
+GL: ARM | Mali-G52 | OpenGL ES 3.2 v1.g24p0-00eac0.5cf997d99c32d182934b9158e1ea8dfc
+RKNN: init ok in=1 out=1 input dims=1,224,224,3 type=2 fmt=1 size=150528
+rga_api version 1.10.1_[4]
+RGA dst0 handle=11 fd=32 stride=896 map=0xffff84f05000
+RGA dst1 handle=12 fd=35 stride=896 map=0xffff84ed4000
+SIDELOAD: selfpath /dev/video9 streaming 640x400 NV12
+SIDELOAD: selfpath /dev/video19 streaming 640x400 NV12
+STREAM: started /dev/video8 and /dev/video18
+RKNN breakdown: inputs=1.15 run=2.61 outputs=0.10 total=3.87
+MODESET pending fb=1920x1080 crtc=1920x1080
+RKNN breakdown: inputs=0.24 run=2.76 outputs=0.08 total=3.08
+RKNN breakdown: inputs=0.21 run=2.88 outputs=0.09 total=3.18
+RKNN breakdown: inputs=0.37 run=3.24 outputs=0.10 total=3.71
+RKNN breakdown: inputs=0.22 run=3.06 outputs=0.07 total=3.35
+MODESET ok fb=1920x1080 crtc=1920x1080
+RKNN breakdown: inputs=0.38 run=3.24 outputs=0.10 total=3.72
+RKNN breakdown: inputs=0.20 run=3.05 outputs=0.08 total=3.33
+RKNN breakdown: inputs=0.38 run=3.23 outputs=0.10 total=3.71
+STALE cam1 blanked at t=473859.715 age=84.3ms
+RECOVER cam1 at t=473993.832 outage=134.1ms
+PROGRESS min=1 t=60s frames=2936 fps=48.81 soc_temp=86.25C gpu_temp=85.62C dmc_freq=1056000000 dmc_load=41 npu_load=100 gpu_util=57 mem_avail_kb=1558392 rss_kb=70988 fds=49 throttle_samples=48
+PROGRESS min=2 t=60s frames=5781 fps=47.13 soc_temp=88.12C gpu_temp=88.75C dmc_freq=1056000000 dmc_load=40 npu_load=100 gpu_util=56 mem_avail_kb=1584504 rss_kb=71780 fds=49 throttle_samples=102
+RUN: elapsed_total=125.02 s measured=120.02 s frames=6008
+CAM vir0/video8 (online): frames=6951 fps=57.92 dropped=249 gap_events=233 bad_ts_flags=0 interval_ms p50=16.654 p99=33.323 max=99.898 max_gap=5_at=57.00s deq_age_ms p50=8.838 p99=24.356 max=97.843
+CAM vir1/video18 (readback): frames=6925 fps=57.70 dropped=323 gap_events=305 bad_ts_flags=0 interval_ms p50=16.655 p99=33.327 max=205.560 max_gap=5_at=57.00s deq_age_ms p50=11.659 p99=28.931 max=99.173
+FLIP: flips=5708 missed_vblanks=2955 missed_pct=51.7694 stalls=0 timeouts=0 flip_interval_ms p50=16.676 p99=33.512 max=116.648 render_ms p50=14.362 p99=24.889 max=101.879
+LAT cam0_ms p50=35.178 p99=60.183 max=99.660 | cam1_ms p50=35.644 p99=63.426 max=99.964
+OFFSET cam0-cam1_ms p50=0.379 min=-0.869 max=5.978 drift_first10=2.480 last10=0.383 delta=-2.097
+SIDELOAD: rknn_runs=14561 rga_ms p50=1.790 p99=5.176 max=41.123 | rknn_ms p50=5.243 p99=9.686 max=40.322
+MON sideload: cpu=cpu0=96.0% cpu1=96.0% cpu2=95.8% cpu3=95.8% 
+MON sideload: soc_temp_avg=85.91C soc_temp_max=88.75C soc_temp_min=75.00C gpu_temp_max=88.75C
+MON sideload: dmc_freq_max=1056000000 dmc_freq_min=528000000 dmc_load_max=51 npu_load_max=100 gpu_util_max=58 gpu_util_min=0
+MON sideload: throttle_samples=107 mem_avail_min_kb=1460352 rss_max_kb=71780 fds_max=49 gov=ondemand dmc_gov=dmc_ondemand
+ISP vir0:
+rkisp-vir0 ISP:0x50 Version:v02.06.01
+clk_isp    297000000
+aclk_isp   396000000
+hclk_isp   198000000
+Interrupt  Cnt:15016 ErrCnt:0
+Input      rockchip-csi2-dphy1 Format:Y10_1X8 Size:1280x800@120fps Offset(0,0) Inp:0x14
+ISP vir1:
+rkisp-vir1 ISP:0x50 Version:v02.06.01
+clk_isp    297000000
+aclk_isp   396000000
+hclk_isp   198000000
+Interrupt  Cnt:15064 ErrCnt:0
+Input      rkcif_mipi_lvds Format:Y10_1X8 Size:1280x800@120fps Offset(0,0) Inp:0x104
+ISP cif:
+Driver Version:v00.02.00
+Work Mode:ping pong
+Monitor Mode:idle
+aclk_cif:396000000
+hclk_cif:198000000
+dclk_cif:297000000
+iclk_cif_g:0
+dmesg: read kernel buffer failed: Operation not permitted
+dmesg_match_lines=0

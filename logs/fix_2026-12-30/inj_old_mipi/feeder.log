@@ -1,0 +1,18 @@
+sudo: unable to resolve host tracker: Temporary failure in name resolution
+[974.544] vir0: sensor: vblank=1029 (~60.0 fps) exposure=850 gain=128
+[974.559] vir1: sensor: vblank=1029 (~60.0 fps) exposure=850 gain=128
+[974.572] feeder: ready
+[976.358] vir0: stream start
+[976.413] vir0: running
+[976.417] vir1: stream start
+[976.479] vir1: running
+[984.581] vir0: 48.75 fps frames=488 gaps=0 seqback=0 drops=0 err=0 overruns=0 stalls=0 restarts=0 isp_max=7.8ms
+[984.582] vir1: 48.55 fps frames=486 gaps=0 seqback=0 drops=0 err=0 overruns=0 stalls=0 restarts=0 isp_max=6.8ms
+[986.171] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 584 (absorbed, frame dropped)
+[991.700] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 915 (absorbed, frame dropped)
+[993.615] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 1029 (absorbed, frame dropped)
+[994.165] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 1061 (absorbed, frame dropped)
+[994.594] vir0: 59.23 fps frames=1081 gaps=0 seqback=0 drops=0 err=0 overruns=4 stalls=0 restarts=0 isp_max=6.8ms
+[994.594] vir1: 60.03 fps frames=1087 gaps=0 seqback=0 drops=0 err=0 overruns=0 stalls=0 restarts=0 isp_max=6.7ms
+[997.565] vir0: stream stop (frames=1197 gaps=0 seqback=0 drops=0 err=0 overruns=4 stalls=0 restarts=0)
+[997.609] vir1: stream stop (frames=1266 gaps=0 seqback=0 drops=0 err=0 overruns=0 stalls=0 restarts=0)

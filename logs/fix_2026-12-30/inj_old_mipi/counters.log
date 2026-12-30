@@ -1,0 +1,14 @@
+983.11 iommu_irq=+0 raw_dummy:0 bufcnt:6 load=0.53
+984.34 iommu_irq=+0 raw_dummy:0 bufcnt:6 load=0.53
+985.56 iommu_irq=+0 raw_dummy:0 bufcnt:6 load=0.53
+986.77 iommu_irq=+0 raw_dummy:0 bufcnt:6 load=0.56
+987.99 iommu_irq=+0 raw_dummy:0 bufcnt:6 load=0.56
+989.21 iommu_irq=+0 raw_dummy:0 bufcnt:6 load=0.56
+990.42 iommu_irq=+0 raw_dummy:0 bufcnt:6 load=0.56
+991.64 iommu_irq=+0 raw_dummy:0 bufcnt:6 load=0.60
+992.86 iommu_irq=+0 raw_dummy:0 bufcnt:6 load=0.60
+994.07 iommu_irq=+0 raw_dummy:0 bufcnt:6 load=0.60
+995.31 iommu_irq=+0 raw_dummy:0 bufcnt:5 load=0.60
+996.52 iommu_irq=+0 raw_dummy:0 bufcnt:6 load=0.71
+997.69 iommu_irq=+0  load=0.71
+998.85 iommu_irq=+0  load=0.71

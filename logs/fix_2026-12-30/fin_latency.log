@@ -1,0 +1,36 @@
+== feeder_old 60
+/dev/video8 STREAMON ok in 74 ms
+/dev/video18 STREAMON ok in 2 ms
+/dev/video8 frames=1141 fps=60.05 gaps=0 err=0 ts_interval[min/max]=16.54/16.77 ms max_dq_gap=17.1 ms latency[avg/max]=4.28/4.79 ms luma=21.5 last_frame_age=3 ms
+/dev/video18 frames=1141 fps=60.05 gaps=0 err=0 ts_interval[min/max]=16.51/16.79 ms max_dq_gap=17.1 ms latency[avg/max]=13.17/13.72 ms luma=22.7 last_frame_age=1 ms
+/dev/video8 STREAMOFF in 507 ms
+/dev/video18 STREAMOFF in 511 ms
+[4326.332] vir0: stream stop (frames=1200 gaps=0 seqback=0 drops=0 err=0 overruns=0 stalls=0 restarts=0)
+[4326.364] vir1: stream stop (frames=1257 gaps=0 seqback=0 drops=0 err=0 overruns=0 stalls=0 restarts=0)
+== feeder_old 120
+/dev/video8 STREAMON ok in 96 ms
+/dev/video18 STREAMON ok in 2 ms
+/dev/video8 frames=2293 fps=120.63 gaps=0 err=0 ts_interval[min/max]=8.16/8.42 ms max_dq_gap=9.2 ms latency[avg/max]=3.95/4.88 ms luma=18.1 last_frame_age=1 ms
+/dev/video18 frames=2292 fps=120.63 gaps=0 err=0 ts_interval[min/max]=8.16/8.42 ms max_dq_gap=9.1 ms latency[avg/max]=11.82/12.71 ms luma=18.4 last_frame_age=5 ms
+/dev/video8 STREAMOFF in 531 ms
+/dev/video18 STREAMOFF in 511 ms
+[4351.516] vir0: stream stop (frames=2413 gaps=0 seqback=0 drops=0 err=0 overruns=0 stalls=0 restarts=0)
+[4351.548] vir1: stream stop (frames=2527 gaps=0 seqback=0 drops=0 err=0 overruns=0 stalls=0 restarts=0)
+== feeder 60
+/dev/video8 STREAMON ok in 205 ms
+/dev/video18 STREAMON ok in 2 ms
+/dev/video8 frames=1141 fps=60.05 gaps=0 err=0 ts_interval[min/max]=16.55/16.81 ms max_dq_gap=17.1 ms latency[avg/max]=4.27/4.74 ms luma=17.3 last_frame_age=3 ms
+/dev/video18 frames=1141 fps=60.05 gaps=0 err=0 ts_interval[min/max]=16.54/16.79 ms max_dq_gap=17.1 ms latency[avg/max]=13.62/14.13 ms luma=18.7 last_frame_age=1 ms
+/dev/video8 STREAMOFF in 523 ms
+/dev/video18 STREAMOFF in 540 ms
+[4376.797] vir0: stream stop (frames=1201 gaps=0 seqback=0 drops=0 err=0 overruns=0 stalls=0 restarts=0)
+[4376.832] vir1: stream stop (frames=1258 gaps=0 seqback=0 drops=0 err=0 overruns=0 stalls=0 restarts=0)
+== feeder 120
+/dev/video8 STREAMON ok in 194 ms
+/dev/video18 STREAMON ok in 2 ms
+/dev/video8 frames=2293 fps=120.63 gaps=0 err=0 ts_interval[min/max]=8.13/8.46 ms max_dq_gap=11.2 ms latency[avg/max]=4.22/7.23 ms luma=18.9 last_frame_age=0 ms
+/dev/video18 frames=2292 fps=120.63 gaps=0 err=0 ts_interval[min/max]=8.15/8.42 ms max_dq_gap=10.7 ms latency[avg/max]=14.31/15.33 ms luma=20.3 last_frame_age=6 ms
+/dev/video8 STREAMOFF in 532 ms
+/dev/video18 STREAMOFF in 542 ms
+[4402.109] vir0: stream stop (frames=2412 gaps=0 seqback=0 drops=0 err=0 overruns=0 stalls=0 restarts=0)
+[4402.149] vir1: stream stop (frames=2528 gaps=0 seqback=0 drops=0 err=0 overruns=0 stalls=0 restarts=0)

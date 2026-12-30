@@ -1,0 +1,21 @@
+[ 7674.867386] tracker kernel: rkisp_hw fdff0000.rkisp: set isp clk = 396000000Hz
+[ 7674.876480] tracker kernel: rkisp rkisp-vir0: first params buf queue
+[ 7674.876795] tracker kernel: rockchip-csi2-dphy1: dphy1, data_rate_mbps 800
+[ 7674.876920] tracker kernel: rockchip-csi2-dphy csi2-dphy1: csi2_dphy_s_stream stream on:1, dphy1, ret 0
+[ 7674.950099] tracker kernel: rkisp-vir0: tx stream:4 lose frame:0, isp state:0x20001 frame:54252
+[ 7674.954227] tracker kernel: rkisp rkisp-vir1: first params buf queue
+[ 7674.964745] tracker kernel: rkcif_mipi_lvds: stream[0] start streaming
+[ 7674.965079] tracker kernel: rockchip-mipi-csi2 mipi-csi2: stream on, src_sd: 000000002812e1f0, sd_name:rockchip-csi2-dphy2
+[ 7674.975295] tracker kernel: rockchip-mipi-csi2 mipi-csi2: stream ON
+[ 7674.985387] tracker kernel: rockchip-csi2-dphy2: dphy2, data_rate_mbps 800
+[ 7674.985498] tracker kernel: rockchip-csi2-dphy csi2-dphy2: csi2_dphy_s_stream stream on:1, dphy2, ret 0
+[ 8274.954404] tracker kernel: rockchip-csi2-dphy csi2-dphy1: csi2_dphy_s_stream_stop stream stop, dphy1
+[ 8274.954453] tracker kernel: rockchip-csi2-dphy csi2-dphy1: csi2_dphy_s_stream stream on:0, dphy1, ret 0
+[ 8275.475718] tracker kernel: rkisp-vir0: rkisp_isp_sd_s_stream wait timeout, mode:4 state:0x20001
+[ 8275.991364] tracker kernel: rkisp-vir0: rkisp_stream_stop id:4 timeout
+[ 8275.994336] tracker kernel: rkcif_mipi_lvds: stream[0] start stopping, total mode 0x1, cur 0x1
+[ 8275.994383] tracker kernel: rockchip-mipi-csi2 mipi-csi2: stream off, src_sd: 000000002812e1f0, sd_name:rockchip-csi2-dphy2
+[ 8275.997001] tracker kernel: rockchip-mipi-csi2 mipi-csi2: stream OFF
+[ 8275.999476] tracker kernel: rockchip-csi2-dphy csi2-dphy2: csi2_dphy_s_stream_stop stream stop, dphy2
+[ 8275.999499] tracker kernel: rockchip-csi2-dphy csi2-dphy2: csi2_dphy_s_stream stream on:0, dphy2, ret 0
+[ 8276.008360] tracker kernel: rkcif_mipi_lvds: stream[0] stopping finished, dma_en 0x0

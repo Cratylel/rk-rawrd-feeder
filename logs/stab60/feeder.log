@@ -1,0 +1,80 @@
+[4091.392] vir0: sensor: vblank=1029 (~60.0 fps) exposure=850 gain=128
+[4091.408] vir1: sensor: vblank=1029 (~60.0 fps) exposure=850 gain=128
+[4091.419] feeder: ready
+[4093.143] vir0: stream start
+[4093.193] vir0: running
+[4093.195] vir1: stream start
+[4093.252] vir1: running
+[4102.652] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 566 (absorbed, frame dropped)
+[4121.442] vir0: 56.36 fps frames=1692 gaps=0 drops=0 err=0 overruns=1 stalls=0 isp_max=3.6ms
+[4121.442] vir1: 56.36 fps frames=1692 gaps=0 drops=0 err=0 overruns=0 stalls=0 isp_max=3.6ms
+[4151.470] vir0: 60.04 fps frames=3495 gaps=0 drops=0 err=0 overruns=1 stalls=0 isp_max=3.7ms
+[4151.470] vir1: 60.04 fps frames=3495 gaps=0 drops=0 err=0 overruns=0 stalls=0 isp_max=3.7ms
+[4177.209] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 5042 (absorbed, frame dropped)
+[4181.510] vir0: 59.99 fps frames=5297 gaps=0 drops=0 err=0 overruns=2 stalls=0 isp_max=4.3ms
+[4181.511] vir1: 60.05 fps frames=5299 gaps=0 drops=0 err=0 overruns=0 stalls=0 isp_max=3.9ms
+[4211.550] vir0: 60.05 fps frames=7101 gaps=0 drops=0 err=0 overruns=2 stalls=0 isp_max=3.9ms
+[4211.550] vir1: 60.05 fps frames=7103 gaps=0 drops=0 err=0 overruns=0 stalls=0 isp_max=3.8ms
+[4241.589] vir0: 60.02 fps frames=8904 gaps=0 drops=0 err=0 overruns=2 stalls=0 isp_max=4.9ms
+[4241.589] vir1: 60.06 fps frames=8907 gaps=0 drops=0 err=0 overruns=0 stalls=0 isp_max=3.9ms
+[4271.628] vir0: 60.05 fps frames=10708 gaps=0 drops=0 err=0 overruns=2 stalls=0 isp_max=4.4ms
+[4271.629] vir1: 60.05 fps frames=10711 gaps=0 drops=0 err=0 overruns=0 stalls=0 isp_max=3.8ms
+[4298.495] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 12324 (absorbed, frame dropped)
+[4301.669] vir0: 59.98 fps frames=12510 gaps=0 drops=0 err=0 overruns=3 stalls=0 isp_max=3.9ms
+[4301.670] vir1: 60.05 fps frames=12515 gaps=0 drops=0 err=0 overruns=0 stalls=0 isp_max=3.9ms
+[4331.706] vir0: 60.06 fps frames=14314 gaps=0 drops=0 err=0 overruns=3 stalls=0 isp_max=3.8ms
+[4331.706] vir1: 60.03 fps frames=14318 gaps=0 drops=0 err=0 overruns=0 stalls=0 isp_max=3.8ms
+[4361.748] vir0: 60.05 fps frames=16118 gaps=0 drops=0 err=0 overruns=3 stalls=0 isp_max=3.9ms
+[4361.748] vir1: 60.05 fps frames=16122 gaps=0 drops=0 err=0 overruns=0 stalls=0 isp_max=4.4ms
+[4391.787] vir0: 60.06 fps frames=17922 gaps=0 drops=0 err=0 overruns=3 stalls=0 isp_max=3.8ms
+[4391.787] vir1: 60.06 fps frames=17926 gaps=0 drops=0 err=0 overruns=0 stalls=0 isp_max=3.8ms
+[4421.826] vir0: 60.02 fps frames=19725 gaps=0 drops=0 err=0 overruns=3 stalls=0 isp_max=3.8ms
+[4421.827] vir1: 60.05 fps frames=19730 gaps=0 drops=0 err=0 overruns=0 stalls=0 isp_max=4.0ms
+[4451.870] vir0: 60.05 fps frames=21529 gaps=0 drops=0 err=0 overruns=3 stalls=0 isp_max=3.7ms
+[4451.870] vir1: 60.05 fps frames=21534 gaps=0 drops=0 err=0 overruns=0 stalls=0 isp_max=3.8ms
+[4481.907] vir0: 60.06 fps frames=23333 gaps=0 drops=0 err=0 overruns=3 stalls=0 isp_max=3.8ms
+[4481.908] vir1: 60.06 fps frames=23338 gaps=0 drops=0 err=0 overruns=0 stalls=0 isp_max=3.9ms
+[4511.947] vir0: 60.05 fps frames=25137 gaps=0 drops=0 err=0 overruns=3 stalls=0 isp_max=3.9ms
+[4511.948] vir1: 60.02 fps frames=25141 gaps=0 drops=0 err=0 overruns=0 stalls=0 isp_max=3.7ms
+[4540.118] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 26832 (absorbed, frame dropped)
+[4540.285] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 26841 (absorbed, frame dropped)
+[4540.369] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 26845 (absorbed, frame dropped)
+[4541.989] vir0: 59.85 fps frames=26935 gaps=0 drops=0 err=0 overruns=6 stalls=0 isp_max=3.9ms
+[4541.989] vir1: 60.05 fps frames=26945 gaps=0 drops=0 err=0 overruns=0 stalls=0 isp_max=3.7ms
+[4572.033] vir0: 60.04 fps frames=28739 gaps=0 drops=0 err=0 overruns=6 stalls=0 isp_max=3.8ms
+[4572.034] vir1: 60.04 fps frames=28749 gaps=0 drops=0 err=0 overruns=0 stalls=0 isp_max=3.7ms
+[4602.075] vir0: 60.05 fps frames=30543 gaps=0 drops=0 err=0 overruns=6 stalls=0 isp_max=3.9ms
+[4602.075] vir1: 60.05 fps frames=30553 gaps=0 drops=0 err=0 overruns=0 stalls=0 isp_max=3.7ms
+[4632.118] vir0: 60.05 fps frames=32347 gaps=0 drops=0 err=0 overruns=6 stalls=0 isp_max=3.8ms
+[4632.118] vir1: 60.05 fps frames=32357 gaps=0 drops=0 err=0 overruns=0 stalls=0 isp_max=3.8ms
+[4661.057] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 34091 (absorbed, frame dropped)
+[4661.141] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 34095 (absorbed, frame dropped)
+[4661.376] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 34108 (absorbed, frame dropped)
+[4661.477] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 34113 (absorbed, frame dropped)
+[4662.157] vir0: 59.69 fps frames=34140 gaps=2 drops=0 err=0 overruns=10 stalls=0 isp_max=34.1ms
+[4662.157] vir1: 59.92 fps frames=34157 gaps=4294967298 drops=1 err=0 overruns=0 stalls=0 isp_max=36.4ms
+[4692.195] vir0: 60.06 fps frames=35944 gaps=2 drops=0 err=0 overruns=10 stalls=0 isp_max=4.0ms
+[4692.196] vir1: 60.06 fps frames=35961 gaps=4294967298 drops=1 err=0 overruns=0 stalls=0 isp_max=5.7ms
+[4722.236] vir0: 60.05 fps frames=37748 gaps=2 drops=0 err=0 overruns=10 stalls=0 isp_max=3.7ms
+[4722.236] vir1: 60.05 fps frames=37765 gaps=4294967298 drops=1 err=0 overruns=0 stalls=0 isp_max=5.7ms
+[4752.272] vir0: 60.06 fps frames=39552 gaps=2 drops=0 err=0 overruns=10 stalls=0 isp_max=3.9ms
+[4752.273] vir1: 60.06 fps frames=39569 gaps=4294967298 drops=1 err=0 overruns=0 stalls=0 isp_max=5.7ms
+[4782.316] vir0: 59.95 fps frames=41353 gaps=2 drops=0 err=0 overruns=10 stalls=0 isp_max=6.1ms
+[4782.316] vir1: 59.48 fps frames=41356 gaps=4294967298 drops=1 err=0 overruns=0 stalls=0 isp_max=5.8ms
+[4782.838] vir1: STALL: no raw frames  (last seq 41358, inflight 0)
+[4812.355] vir0: 60.06 fps frames=43157 gaps=3 drops=0 err=0 overruns=10 stalls=0 isp_max=3.8ms
+[4812.355] vir1: 0.00 fps frames=41356 gaps=4294967298 drops=1 err=0 overruns=0 stalls=1 isp_max=0.0ms
+[4842.396] vir0: 60.05 fps frames=44961 gaps=3 drops=0 err=0 overruns=10 stalls=0 isp_max=4.2ms
+[4842.396] vir1: 0.00 fps frames=41356 gaps=4294967298 drops=1 err=0 overruns=0 stalls=1 isp_max=0.0ms
+[4872.434] vir0: 60.06 fps frames=46765 gaps=3 drops=0 err=0 overruns=10 stalls=0 isp_max=3.8ms
+[4872.435] vir1: 0.00 fps frames=41356 gaps=4294967298 drops=1 err=0 overruns=0 stalls=1 isp_max=0.0ms
+[4902.471] vir0: 60.06 fps frames=48569 gaps=3 drops=0 err=0 overruns=10 stalls=0 isp_max=3.7ms
+[4902.471] vir1: 0.00 fps frames=41356 gaps=4294967298 drops=1 err=0 overruns=0 stalls=1 isp_max=0.0ms
+[4932.511] vir0: 60.02 fps frames=50372 gaps=3 drops=0 err=0 overruns=10 stalls=0 isp_max=3.7ms
+[4932.511] vir1: 0.00 fps frames=41356 gaps=4294967298 drops=1 err=0 overruns=0 stalls=1 isp_max=0.0ms
+[4962.550] vir0: 60.05 fps frames=52176 gaps=3 drops=0 err=0 overruns=10 stalls=0 isp_max=3.9ms
+[4962.550] vir1: 0.00 fps frames=41356 gaps=4294967298 drops=1 err=0 overruns=0 stalls=1 isp_max=0.0ms
+[4992.593] vir0: 60.05 fps frames=53980 gaps=3 drops=0 err=0 overruns=10 stalls=0 isp_max=4.0ms
+[4992.594] vir1: 0.00 fps frames=41356 gaps=4294967298 drops=1 err=0 overruns=0 stalls=1 isp_max=0.0ms
+[4999.318] vir0: stream stop (frames=54351 gaps=3 drops=0 err=0 overruns=10 stalls=0)
+[4999.325] vir1: stream stop (frames=41356 gaps=4294967298 drops=1 err=0 overruns=0 stalls=1)

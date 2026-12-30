@@ -1,0 +1,6 @@
+/dev/video8 STREAMON ok in 72 ms
+/dev/video18 STREAMON ok in 2 ms
+/dev/video8 frames=72257 fps=120.63 gaps=0 err=0 ts_interval[min/max]=7.88/8.73 ms max_dq_gap=13.7 ms latency[avg/max]=3.38/9.77 ms luma=24.3 last_frame_age=0 ms
+/dev/video18 frames=72256 fps=120.63 gaps=0 err=0 ts_interval[min/max]=8.11/8.44 ms max_dq_gap=11.9 ms latency[avg/max]=10.85/14.48 ms luma=23.5 last_frame_age=4 ms
+/dev/video8 STREAMOFF in 525 ms
+/dev/video18 STREAMOFF in 516 ms

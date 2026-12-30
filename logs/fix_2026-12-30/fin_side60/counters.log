@@ -1,0 +1,5 @@
+4437.90 isp0=Cnt:3553 ErrCnt:0 isp1=Cnt:3562 ErrCnt:0 cif=amount:1788 cif_err=0 soc=82777 feeder_ticks=439 load=1.12
+4468.54 isp0=Cnt:7234 ErrCnt:0 isp1=Cnt:7244 ErrCnt:0 cif=amount:3630 cif_err=0 soc=83333 feeder_ticks=779 load=1.50
+4499.22 isp0=Cnt:7824 ErrCnt:0 isp1=Cnt:7942 ErrCnt:0 cif= cif_err= soc=75625 feeder_ticks=838 load=0.96
+app rc=0
+done

@@ -1,0 +1,34 @@
+[Unit]
+Description=Camera feeder for the Rockchip ISP (replaces rkaiq_3A_server)
+Documentation=https://github.com/Cratylel/rk-rawrd-feeder
+# Both answer the driver's start event and would fight over it.
+Conflicts=rkaiq_3A.service
+After=rkaiq_3A.service
+StartLimitIntervalSec=120
+StartLimitBurst=20
+
+[Service]
+Type=notify
+# Put your options into /etc/default/rk-rawrd-feeder: FEEDER_OPTS="--fps 60 --exposure 850 --gain 128"
+Environment="FEEDER_OPTS=--fps 60"
+EnvironmentFile=-/etc/default/rk-rawrd-feeder
+ExecStartPre=/bin/sh -c '! pgrep -x rkaiq_3A_server || { echo "rkaiq_3A_server is running"; exit 1; }'
+ExecStart=/usr/local/bin/rk-rawrd-feeder --ctrl /run/rk-rawrd-feeder/ctrl.sock $FEEDER_OPTS
+
+# The feeder ends itself (code 70) when one of its threads hangs, and pings systemd while all of them run.
+Restart=on-failure
+RestartSec=2
+WatchdogSec=20
+TimeoutStopSec=15
+
+# No root needed: camera nodes and the dma heap belong to group video (udev/60-rk-rawrd-feeder.rules).
+DynamicUser=yes
+SupplementaryGroups=video
+AmbientCapabilities=CAP_SYS_NICE
+CapabilityBoundingSet=CAP_SYS_NICE
+RuntimeDirectory=rk-rawrd-feeder
+ProtectSystem=strict
+ProtectHome=yes
+
+[Install]
+WantedBy=multi-user.target

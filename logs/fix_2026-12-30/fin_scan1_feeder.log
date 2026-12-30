@@ -1,0 +1,9 @@
+[3841.395] vir0: sensor: vblank=1029 (~60.0 fps) exposure=850 gain=128
+[3841.482] vir1: sensor: vblank=1029 (~60.0 fps) exposure=850 gain=128
+[3841.511] feeder: ready
+[3843.606] vir0: stream start
+[3843.672] vir0: running
+[3843.679] vir1: stream start
+[3843.758] vir1: running
+[3989.492] vir1: stream stop (frames=8749 gaps=0 seqback=0 drops=0 err=0 overruns=0 stalls=0 restarts=0)
+[3989.501] vir0: stream stop (frames=8723 gaps=0 seqback=0 drops=0 err=0 overruns=0 stalls=0 restarts=0)

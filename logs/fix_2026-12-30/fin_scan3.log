@@ -1,0 +1,20 @@
+no forced scans, 60s: 0 error lines, scans so far: 1
+forced scans, 60s: 0 error lines, scans: 14
+scan start (monotonic):
+4157.03 4218.56 4223.76 4228.93 4234.12 4239.31 4244.49 4249.67 4254.86 4260.06 4265.23 4270.41 4275.58 4278.03 
+[4149.807] vir0: sensor: vblank=1029 (~60.0 fps) exposure=850 gain=128
+[4149.890] vir1: sensor: vblank=1029 (~60.0 fps) exposure=850 gain=128
+[4149.918] feeder: ready
+[4151.995] vir0: stream start
+[4152.060] vir0: running
+[4152.066] vir1: stream start
+[4152.144] vir1: running
+[4298.364] vir0: stream stop (frames=8721 gaps=0 seqback=0 drops=0 err=0 overruns=0 stalls=0 restarts=0)
+[4298.397] vir1: stream stop (frames=8780 gaps=0 seqback=0 drops=0 err=0 overruns=0 stalls=0 restarts=0)
+PROGRESS min=1 t=61s frames=3567 fps=58.49 soc_temp=86.88C gpu_temp=88.75C dmc_freq=1056000000 dmc_load=32 npu_load=100 gpu_util=56 mem_avail_kb=1698704 rss_kb=70716 fds=49 throttle_samples=55
+PROGRESS min=2 t=61s frames=7183 fps=59.31 soc_temp=86.88C gpu_temp=88.12C dmc_freq=1056000000 dmc_load=27 npu_load=100 gpu_util=36 mem_avail_kb=1697780 rss_kb=71508 fds=49 throttle_samples=110
+RUN: elapsed_total=145.01 s measured=140.01 s frames=8586
+CAM vir0/video8 (online): frames=8407 fps=60.04 dropped=0 gap_events=0 bad_ts_flags=0 interval_ms p50=16.653 p99=16.790 max=17.857 max_gap=0_at=0.00s deq_age_ms p50=8.870 p99=18.389 max=19.253
+CAM vir1/video18 (readback): frames=8407 fps=60.04 dropped=0 gap_events=0 bad_ts_flags=0 interval_ms p50=16.653 p99=16.795 max=17.410 max_gap=0_at=0.00s deq_age_ms p50=18.587 p99=27.680 max=28.520
+FLIP: flips=8299 missed_vblanks=202 missed_pct=2.4340 stalls=0 timeouts=0 flip_interval_ms p50=16.667 p99=33.265 max=33.683 render_ms p50=13.285 p99=15.040 max=19.169
+0

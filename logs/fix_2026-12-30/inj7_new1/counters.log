@@ -1,0 +1,39 @@
+2580.27 iommu_irq=+0 raw_dummy:0 bufcnt:6 load=2.30
+2581.61 iommu_irq=+0 raw_dummy:3 bufcnt:5 load=2.30
+2582.94 iommu_irq=+0 raw_dummy:3 bufcnt:6 load=2.76
+2584.53 iommu_irq=+0 raw_dummy:3 bufcnt:6 load=2.76
+2586.15 iommu_irq=+0 raw_dummy:3 bufcnt:6 load=2.76
+2587.78 iommu_irq=+0 raw_dummy:3 bufcnt:5 load=3.34
+2589.11 iommu_irq=+0 raw_dummy:3 bufcnt:6 load=3.34
+2590.68 iommu_irq=+0 raw_dummy:3 bufcnt:6 load=3.34
+2592.26 iommu_irq=+0 raw_dummy:3 bufcnt:6 load=3.55
+2594.28 iommu_irq=+0 raw_dummy:3 bufcnt:5 load=3.55
+2596.08 iommu_irq=+0 raw_dummy:0 bufcnt:6 load=3.55
+2597.53 iommu_irq=+0 raw_dummy:0 bufcnt:6 load=3.83
+2599.19 iommu_irq=+0 raw_dummy:0 bufcnt:6 load=3.83
+2601.04 iommu_irq=+0 raw_dummy:0 bufcnt:6 load=3.83
+2602.60 iommu_irq=+0 raw_dummy:0 bufcnt:6 load=4.08
+2604.29 iommu_irq=+0 raw_dummy:0 bufcnt:6 load=4.08
+2605.99 iommu_irq=+0 raw_dummy:0 bufcnt:6 load=4.08
+2607.47 iommu_irq=+0 raw_dummy:0 bufcnt:5 load=4.48
+2609.35 iommu_irq=+0 raw_dummy:0 bufcnt:6 load=4.48
+2610.98 iommu_irq=+0 raw_dummy:0 bufcnt:6 load=4.48
+2612.49 iommu_irq=+0 raw_dummy:0 bufcnt:6 load=4.52
+2614.06 iommu_irq=+0 raw_dummy:0 bufcnt:6 load=4.52
+2615.87 iommu_irq=+0 raw_dummy:0 bufcnt:6 load=4.52
+2617.46 iommu_irq=+0 raw_dummy:0 bufcnt:6 load=4.56
+2619.35 iommu_irq=+0 raw_dummy:0 bufcnt:6 load=4.56
+2621.28 iommu_irq=+0 raw_dummy:0 bufcnt:6 load=4.56
+2622.91 iommu_irq=+0 raw_dummy:0 bufcnt:6 load=4.67
+2624.56 iommu_irq=+0 raw_dummy:0 bufcnt:4 load=4.67
+2626.18 iommu_irq=+0 raw_dummy:0 bufcnt:6 load=4.67
+2627.70 iommu_irq=+0 raw_dummy:0 bufcnt:6 load=5.02
+2629.30 iommu_irq=+0 raw_dummy:0 bufcnt:6 load=5.02
+2631.16 iommu_irq=+0 raw_dummy:0 bufcnt:6 load=5.02
+2632.78 iommu_irq=+0 raw_dummy:0 bufcnt:6 load=5.18
+2634.46 iommu_irq=+0 raw_dummy:0 bufcnt:6 load=5.18
+2636.15 iommu_irq=+0 raw_dummy:0 bufcnt:5 load=5.18
+2637.89 iommu_irq=+0 raw_dummy:0 bufcnt:6 load=5.40
+2639.67 iommu_irq=+0  load=5.40
+2641.26 iommu_irq=+0  load=5.40
+2642.67 iommu_irq=+0  load=5.45

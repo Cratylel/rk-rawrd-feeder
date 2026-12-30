@@ -1,0 +1,197 @@
+[6701.067] vir0: sensor: vblank=1029 (~60.0 fps) exposure=850 gain=128
+[6701.079] vir1: sensor: vblank=1029 (~60.0 fps) exposure=850 gain=128
+[6701.089] feeder: ready
+[6702.861] vir0: stream start
+[6702.910] vir0: running
+[6702.912] vir1: stream start
+[6702.967] vir1: running
+[6728.576] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 1539 (absorbed, frame dropped)
+[6731.120] vir0: 56.24 fps frames=1689 gaps=0 seqback=0 drops=0 err=0 overruns=1 stalls=0 restarts=0 isp_max=13.5ms
+[6731.120] vir1: 56.24 fps frames=1689 gaps=2 seqback=0 drops=0 err=0 overruns=0 stalls=0 restarts=0 isp_max=27.7ms
+[6761.162] vir0: 60.01 fps frames=3492 gaps=0 seqback=0 drops=0 err=0 overruns=1 stalls=0 restarts=0 isp_max=12.0ms
+[6761.163] vir1: 60.01 fps frames=3492 gaps=4 seqback=1 drops=1 err=0 overruns=0 stalls=0 restarts=0 isp_max=14.0ms
+[6791.206] vir0: 60.05 fps frames=5296 gaps=0 seqback=0 drops=0 err=0 overruns=1 stalls=0 restarts=0 isp_max=3.9ms
+[6791.206] vir1: 60.05 fps frames=5296 gaps=4 seqback=1 drops=1 err=0 overruns=0 stalls=0 restarts=0 isp_max=6.8ms
+[6821.254] vir0: 60.07 fps frames=7101 gaps=0 seqback=0 drops=0 err=0 overruns=1 stalls=0 restarts=0 isp_max=6.4ms
+[6821.254] vir1: 60.07 fps frames=7101 gaps=4 seqback=1 drops=1 err=0 overruns=0 stalls=0 restarts=0 isp_max=6.5ms
+[6827.113] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 7454 (absorbed, frame dropped)
+[6851.298] vir0: 59.98 fps frames=8903 gaps=1 seqback=1 drops=0 err=0 overruns=2 stalls=0 restarts=0 isp_max=29.6ms
+[6851.298] vir1: 59.98 fps frames=8903 gaps=7 seqback=2 drops=1 err=0 overruns=0 stalls=0 restarts=0 isp_max=30.3ms
+[6853.061] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 9011 (absorbed, frame dropped)
+[6874.095] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 10273 (absorbed, frame dropped)
+[6874.180] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 10277 (absorbed, frame dropped)
+[6881.352] vir0: 59.82 fps frames=10701 gaps=2 seqback=2 drops=0 err=0 overruns=5 stalls=0 restarts=0 isp_max=29.3ms
+[6881.353] vir1: 59.96 fps frames=10705 gaps=9 seqback=2 drops=1 err=0 overruns=0 stalls=0 restarts=0 isp_max=13.2ms
+[6894.714] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 11509 (absorbed, frame dropped)
+[6900.210] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 11838 (absorbed, frame dropped)
+[6905.239] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 12136 (absorbed, frame dropped)
+[6905.310] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 12140 (absorbed, frame dropped)
+[6910.207] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 12433 (absorbed, frame dropped)
+[6911.405] vir0: 59.56 fps frames=12491 gaps=3 seqback=3 drops=2 err=0 overruns=10 stalls=0 restarts=0 isp_max=16.6ms
+[6911.405] vir1: 59.80 fps frames=12502 gaps=14 seqback=2 drops=2 err=0 overruns=0 stalls=0 restarts=0 isp_max=21.6ms
+[6920.567] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 13054 (absorbed, frame dropped)
+[6925.764] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 13365 (absorbed, frame dropped)
+[6941.446] vir0: 59.92 fps frames=14291 gaps=3 seqback=3 drops=2 err=0 overruns=12 stalls=0 restarts=0 isp_max=3.8ms
+[6941.446] vir1: 60.05 fps frames=14306 gaps=14 seqback=2 drops=2 err=0 overruns=0 stalls=0 restarts=0 isp_max=4.9ms
+[6946.549] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 14612 (absorbed, frame dropped)
+[6946.799] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 14626 (absorbed, frame dropped)
+[6951.693] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 14918 (absorbed, frame dropped)
+[6951.763] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 14922 (absorbed, frame dropped)
+[6951.847] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 14926 (absorbed, frame dropped)
+[6956.828] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 15224 (absorbed, frame dropped)
+[6967.345] vir1: STALL: no raw frames  (last seq 15866, inflight 0)
+[6967.997] vir1: raw capture reset done in 651 ms
+[6968.013] vir1: stall cleared
+[6971.490] vir0: 59.58 fps frames=16081 gaps=6 seqback=6 drops=2 err=0 overruns=18 stalls=0 restarts=0 isp_max=23.6ms
+[6971.491] vir1: 58.35 fps frames=16059 gaps=18 seqback=3 drops=2 err=0 overruns=0 stalls=1 restarts=1 isp_max=34.5ms
+[6972.602] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 16168 (absorbed, frame dropped)
+[6998.399] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 17716 (absorbed, frame dropped)
+[7001.533] vir0: 59.88 fps frames=17880 gaps=7 seqback=6 drops=2 err=0 overruns=20 stalls=0 restarts=0 isp_max=11.9ms
+[7001.533] vir1: 60.05 fps frames=17863 gaps=19 seqback=3 drops=2 err=0 overruns=0 stalls=1 restarts=1 isp_max=14.4ms
+[7003.596] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 18027 (absorbed, frame dropped)
+[7024.469] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 19277 (absorbed, frame dropped)
+[7029.483] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 19576 (absorbed, frame dropped)
+[7029.633] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 19584 (absorbed, frame dropped)
+[7031.576] vir0: 59.65 fps frames=19672 gaps=15 seqback=15 drops=2 err=0 overruns=24 stalls=0 restarts=0 isp_max=25.7ms
+[7031.576] vir1: 59.75 fps frames=19658 gaps=29 seqback=9 drops=2 err=0 overruns=0 stalls=1 restarts=1 isp_max=36.2ms
+[7040.228] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 20216 (absorbed, frame dropped)
+[7055.417] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 21127 (absorbed, frame dropped)
+[7055.500] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 21131 (absorbed, frame dropped)
+[7061.616] vir0: 59.82 fps frames=21469 gaps=16 seqback=17 drops=2 err=0 overruns=27 stalls=0 restarts=0 isp_max=36.4ms
+[7061.616] vir1: 59.89 fps frames=21457 gaps=32 seqback=9 drops=2 err=0 overruns=0 stalls=1 restarts=1 isp_max=21.7ms
+[7071.045] vir1: STALL: no raw frames  (last seq 6174, inflight 0)
+[7071.670] vir1: raw capture reset done in 625 ms
+[7071.687] vir1: stall cleared
+[7076.111] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 22366 (absorbed, frame dropped)
+[7081.096] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 22665 (absorbed, frame dropped)
+[7081.203] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 22669 (absorbed, frame dropped)
+[7081.431] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 22682 (absorbed, frame dropped)
+[7086.467] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 22984 (absorbed, frame dropped)
+[7086.634] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 22993 (absorbed, frame dropped)
+[7091.658] vir0: 59.48 fps frames=23256 gaps=20 seqback=19 drops=3 err=0 overruns=33 stalls=0 restarts=0 isp_max=6.4ms
+[7091.659] vir1: 58.29 fps frames=23208 gaps=40 seqback=10 drops=2 err=0 overruns=0 stalls=2 restarts=2 isp_max=37.4ms
+[7091.948] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 23311 (absorbed, frame dropped)
+[7092.032] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 23315 (absorbed, frame dropped)
+[7107.635] vir1: STALL: no raw frames  (last seq 2151, inflight 0)
+[7108.281] vir1: raw capture reset done in 646 ms
+[7108.298] vir1: stall cleared
+[7112.371] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 24532 (absorbed, frame dropped)
+[7117.830] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 24857 (absorbed, frame dropped)
+[7121.698] vir0: 59.49 fps frames=25043 gaps=149 seqback=144 drops=4 err=0 overruns=37 stalls=0 restarts=0 isp_max=15.8ms
+[7121.698] vir1: 58.22 fps frames=24957 gaps=50 seqback=12 drops=2 err=0 overruns=0 stalls=3 restarts=3 isp_max=44.1ms
+[7122.720] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 25151 (absorbed, frame dropped)
+[7127.917] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 25462 (absorbed, frame dropped)
+[7128.001] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 25466 (absorbed, frame dropped)
+[7128.084] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 25470 (absorbed, frame dropped)
+[7128.168] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 25474 (absorbed, frame dropped)
+[7143.477] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 26389 (absorbed, frame dropped)
+[7143.895] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 26413 (absorbed, frame dropped)
+[7151.759] vir0: 59.45 fps frames=26830 gaps=457 seqback=453 drops=5 err=0 overruns=44 stalls=0 restarts=0 isp_max=36.7ms
+[7151.759] vir1: 59.74 fps frames=26753 gaps=60 seqback=15 drops=2 err=0 overruns=0 stalls=3 restarts=3 isp_max=24.6ms
+[7154.124] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 27025 (absorbed, frame dropped)
+[7159.334] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 27334 (absorbed, frame dropped)
+[7159.417] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 27339 (absorbed, frame dropped)
+[7159.497] vir1: STALL: no raw frames  (last seq 3062, inflight 0)
+[7159.628] vir1: raw capture reset done in 130 ms
+[7159.645] vir1: stall cleared
+[7164.232] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 27626 (absorbed, frame dropped)
+[7169.450] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 27940 (absorbed, frame dropped)
+[7169.534] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 27943 (absorbed, frame dropped)
+[7174.632] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 28247 (absorbed, frame dropped)
+[7181.798] vir0: 59.42 fps frames=28615 gaps=766 seqback=762 drops=6 err=0 overruns=51 stalls=0 restarts=0 isp_max=38.0ms
+[7181.799] vir1: 59.06 fps frames=28527 gaps=73 seqback=16 drops=2 err=0 overruns=0 stalls=4 restarts=4 isp_max=37.6ms
+[7185.257] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 28884 (absorbed, frame dropped)
+[7195.751] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 29512 (absorbed, frame dropped)
+[7200.544] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 29797 (absorbed, frame dropped)
+[7202.128] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 29891 (absorbed, frame dropped)
+[7211.840] vir0: 59.75 fps frames=30410 gaps=1075 seqback=1071 drops=6 err=0 overruns=55 stalls=0 restarts=0 isp_max=36.5ms
+[7211.840] vir1: 59.82 fps frames=30324 gaps=78 seqback=16 drops=2 err=0 overruns=0 stalls=4 restarts=4 isp_max=48.4ms
+[7216.120] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 30732 (absorbed, frame dropped)
+[7236.872] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 31977 (absorbed, frame dropped)
+[7237.056] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 31985 (absorbed, frame dropped)
+[7241.879] vir0: 59.79 fps frames=32206 gaps=1371 seqback=1367 drops=6 err=0 overruns=58 stalls=0 restarts=0 isp_max=11.6ms
+[7241.882] vir1: 59.95 fps frames=32126 gaps=80 seqback=16 drops=2 err=0 overruns=0 stalls=4 restarts=4 isp_max=12.0ms
+[7242.069] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 32286 (absorbed, frame dropped)
+[7242.153] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 32290 (absorbed, frame dropped)
+[7242.237] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 32294 (absorbed, frame dropped)
+[7242.305] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 32296 (absorbed, frame dropped)
+[7242.488] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 32307 (absorbed, frame dropped)
+[7247.252] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 32592 (absorbed, frame dropped)
+[7257.994] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 33235 (absorbed, frame dropped)
+[7268.045] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 33834 (absorbed, frame dropped)
+[7271.921] vir0: 59.45 fps frames=33992 gaps=1679 seqback=1677 drops=6 err=0 overruns=66 stalls=0 restarts=0 isp_max=26.1ms
+[7271.922] vir1: 59.88 fps frames=33925 gaps=83 seqback=17 drops=3 err=0 overruns=0 stalls=4 restarts=4 isp_max=48.7ms
+[7273.201] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 34143 (absorbed, frame dropped)
+[7273.369] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 34153 (absorbed, frame dropped)
+[7273.453] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 34156 (absorbed, frame dropped)
+[7299.205] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 35699 (absorbed, frame dropped)
+[7301.986] vir0: 59.60 fps frames=35784 gaps=1965 seqback=1962 drops=8 err=0 overruns=70 stalls=0 restarts=0 isp_max=23.6ms
+[7301.987] vir1: 59.80 fps frames=35723 gaps=93 seqback=21 drops=3 err=0 overruns=0 stalls=4 restarts=4 isp_max=37.8ms
+[7319.872] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 36939 (absorbed, frame dropped)
+[7330.515] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 37576 (absorbed, frame dropped)
+[7330.617] vir1: STALL: no raw frames  (last seq 10253, inflight 0)
+[7330.749] vir1: raw capture reset done in 131 ms
+[7330.765] vir1: stall cleared
+[7332.032] vir0: 59.88 fps frames=37583 gaps=2200 seqback=2198 drops=8 err=0 overruns=72 stalls=0 restarts=0 isp_max=37.7ms
+[7332.033] vir1: 59.51 fps frames=37511 gaps=95 seqback=21 drops=3 err=0 overruns=0 stalls=5 restarts=5 isp_max=19.0ms
+[7340.653] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 38182 (absorbed, frame dropped)
+[7340.756] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 38186 (absorbed, frame dropped)
+[7341.110] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 38205 (absorbed, frame dropped)
+[7345.890] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 38492 (absorbed, frame dropped)
+[7361.444] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 39425 (absorbed, frame dropped)
+[7361.508] vir1: STALL: no raw frames  (last seq 1841, inflight 0)
+[7361.634] vir1: raw capture reset done in 125 ms
+[7361.650] vir1: stall cleared
+[7362.072] vir0: 59.69 fps frames=39376 gaps=2463 seqback=2463 drops=8 err=0 overruns=77 stalls=0 restarts=0 isp_max=11.3ms
+[7362.072] vir1: 59.52 fps frames=39299 gaps=98 seqback=22 drops=4 err=0 overruns=0 stalls=6 restarts=6 isp_max=46.8ms
+[7366.630] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 39733 (absorbed, frame dropped)
+[7382.197] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 40668 (absorbed, frame dropped)
+[7382.532] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 40686 (absorbed, frame dropped)
+[7392.113] vir0: 59.75 fps frames=41171 gaps=2708 seqback=2708 drops=9 err=0 overruns=80 stalls=0 restarts=0 isp_max=40.0ms
+[7392.113] vir1: 59.88 fps frames=41098 gaps=104 seqback=25 drops=4 err=0 overruns=0 stalls=6 restarts=6 isp_max=12.4ms
+[7397.699] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 41594 (absorbed, frame dropped)
+[7408.179] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 42224 (absorbed, frame dropped)
+[7408.346] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 42233 (absorbed, frame dropped)
+[7413.238] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 42524 (absorbed, frame dropped)
+[7413.394] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 42533 (absorbed, frame dropped)
+[7413.477] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 42537 (absorbed, frame dropped)
+[7418.458] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 42835 (absorbed, frame dropped)
+[7418.724] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 42848 (absorbed, frame dropped)
+[7422.153] vir0: 59.49 fps frames=42958 gaps=3007 seqback=3008 drops=9 err=0 overruns=88 stalls=0 restarts=0 isp_max=34.1ms
+[7422.154] vir1: 59.69 fps frames=42891 gaps=113 seqback=25 drops=4 err=0 overruns=0 stalls=6 restarts=6 isp_max=18.4ms
+[7423.722] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 43148 (absorbed, frame dropped)
+[7423.973] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 43163 (absorbed, frame dropped)
+[7444.058] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 44366 (absorbed, frame dropped)
+[7444.394] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 44384 (absorbed, frame dropped)
+[7444.511] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 44389 (absorbed, frame dropped)
+[7449.858] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 44710 (absorbed, frame dropped)
+[7452.195] vir0: 59.55 fps frames=44747 gaps=3284 seqback=3287 drops=10 err=0 overruns=94 stalls=0 restarts=0 isp_max=12.6ms
+[7452.195] vir1: 59.85 fps frames=44689 gaps=117 seqback=26 drops=6 err=0 overruns=0 stalls=6 restarts=6 isp_max=25.3ms
+[7482.235] vir0: 59.99 fps frames=46549 gaps=3497 seqback=3501 drops=10 err=0 overruns=94 stalls=0 restarts=0 isp_max=34.9ms
+[7482.235] vir1: 59.85 fps frames=46487 gaps=119 seqback=26 drops=7 err=0 overruns=0 stalls=6 restarts=6 isp_max=12.3ms
+[7486.282] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 46893 (absorbed, frame dropped)
+[7491.462] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 47203 (absorbed, frame dropped)
+[7496.256] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 47488 (absorbed, frame dropped)
+[7496.393] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 47496 (absorbed, frame dropped)
+[7506.620] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 48109 (absorbed, frame dropped)
+[7511.783] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 48418 (absorbed, frame dropped)
+[7512.117] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 48436 (absorbed, frame dropped)
+[7512.279] vir0: 59.55 fps frames=48338 gaps=3709 seqback=3714 drops=11 err=0 overruns=101 stalls=0 restarts=0 isp_max=6.4ms
+[7512.279] vir1: 59.95 fps frames=48288 gaps=120 seqback=26 drops=7 err=0 overruns=0 stalls=6 restarts=6 isp_max=23.8ms
+[7516.997] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 48729 (absorbed, frame dropped)
+[7517.164] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 48738 (absorbed, frame dropped)
+[7517.315] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 48745 (absorbed, frame dropped)
+[7542.319] vir0: 59.85 fps frames=50136 gaps=3930 seqback=3935 drops=11 err=0 overruns=104 stalls=0 restarts=0 isp_max=3.7ms
+[7542.319] vir1: 60.05 fps frames=50092 gaps=120 seqback=26 drops=7 err=0 overruns=0 stalls=6 restarts=6 isp_max=4.1ms
+[7563.635] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 51525 (absorbed, frame dropped)
+[7569.164] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 51856 (absorbed, frame dropped)
+[7572.362] vir0: 59.85 fps frames=51934 gaps=4161 seqback=4168 drops=13 err=0 overruns=106 stalls=0 restarts=0 isp_max=17.5ms
+[7572.363] vir1: 59.91 fps frames=51892 gaps=123 seqback=26 drops=8 err=0 overruns=0 stalls=6 restarts=6 isp_max=34.4ms
+[7574.045] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 52148 (absorbed, frame dropped)
+[7574.128] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 52151 (absorbed, frame dropped)
+[7589.884] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 53097 (absorbed, frame dropped)
+[7589.968] vir0: raw DMA OVERRUN: up to 65536 bytes past the frame, seq 53100 (absorbed, frame dropped)
+[7602.405] vir0: 59.75 fps frames=53729 gaps=4411 seqback=4417 drops=13 err=0 overruns=110 stalls=0 restarts=0 isp_max=4.7ms
+[7602.405] vir1: 60.05 fps frames=53696 gaps=123 seqback=26 drops=8 err=0 overruns=0 stalls=6 restarts=6 isp_max=3.9ms
+[7609.696] vir0: stream stop (frames=54135 gaps=4449 seqback=4456 drops=13 err=0 overruns=110 stalls=0 restarts=0)
+[7609.739] vir1: stream stop (frames=54134 gaps=123 seqback=26 drops=8 err=0 overruns=0 stalls=6 restarts=6)

@@ -1,0 +1,12 @@
+mode=both secs=180 app_rc=0 storm=0 iommu_irqs_now=2
+scans=33 mipi_err=14921 page_faults=0 vb2_warn=1 timeouts=2
+overruns=1396 stalls=3 max_raw_dummy=14
+resets:  7 vir0: RUNAWAY; 3 vir1: no frames;  injections=5379
+[3206.877] vir0: stream stop (frames=7287 gaps=696 seqback=679 drops=36 err=0 overruns=1396 stalls=0 restarts=7)
+[3206.948] vir1: stream stop (frames=10286 gaps=1235 seqback=867 drops=61 err=0 overruns=0 stalls=3 restarts=3)
+STALE cam0 blanked at t=3197297.341 age=101.0ms
+PROGRESS min=3 t=60s frames=7632 fps=44.00 soc_temp=87.50C gpu_temp=86.25C dmc_freq=1056000000 dmc_load=32 npu_load=100 gpu_util=31 mem_avail_kb=1477696 rss_kb=71780 fds=49 throttle_samples=157
+RUN: elapsed_total=185.00 s measured=180.00 s frames=7804
+CAM vir0/video8 (online): frames=6459 fps=35.88 dropped=2341 gap_events=1879 bad_ts_flags=0 interval_ms p50=16.719 p99=95.287 max=496.595 max_gap=24_at=39.95s deq_age_ms p50=10.091 p99=51.344 max=455.
+CAM vir1/video18 (readback): frames=8938 fps=49.66 dropped=2119 gap_events=1846 bad_ts_flags=0 interval_ms p50=16.663 p99=63.918 max=520.482 max_gap=9_at=3.08s deq_age_ms p50=15.491 p99=67.480 max=521
+FLIP: flips=7500 missed_vblanks=6234 missed_pct=83.1200 stalls=7 timeouts=4 flip_interval_ms p50=16.695 p99=53.156 max=380.330 render_ms p50=14.620 p99=37.029 max=381.344

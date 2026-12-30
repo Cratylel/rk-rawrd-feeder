@@ -1,0 +1,14 @@
+sudo: unable to resolve host tracker: Temporary failure in name resolution
+[1005.501] vir0: sensor: vblank=1029 (~60.0 fps) exposure=850 gain=128
+[1005.520] vir1: sensor: vblank=1029 (~60.0 fps) exposure=850 gain=128
+[1005.535] feeder: ready
+[1007.292] vir0: stream start
+[1007.344] vir0: running
+[1007.346] vir1: stream start
+[1007.399] vir1: running
+[1015.546] vir0: 48.95 fps frames=490 gaps=0 seqback=0 drops=0 err=0 overruns=0 stalls=0 restarts=0 isp_max=4.9ms
+[1015.546] vir1: 48.85 fps frames=489 gaps=0 seqback=0 drops=0 err=0 overruns=0 stalls=0 restarts=0 isp_max=4.8ms
+[1025.560] vir0: 60.01 fps frames=1091 gaps=0 seqback=0 drops=0 err=0 overruns=0 stalls=0 restarts=0 isp_max=3.7ms
+[1025.561] vir1: 60.01 fps frames=1090 gaps=0 seqback=0 drops=0 err=0 overruns=0 stalls=0 restarts=0 isp_max=3.8ms
+[1028.477] vir0: stream stop (frames=1205 gaps=0 seqback=0 drops=0 err=0 overruns=0 stalls=0 restarts=0)
+[1028.493] vir1: stream stop (frames=1265 gaps=0 seqback=0 drops=0 err=0 overruns=0 stalls=0 restarts=0)

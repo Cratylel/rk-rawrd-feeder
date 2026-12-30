@@ -1,0 +1,83 @@
+[ 4113.057765] tracker kernel: rkisp_hw fdff0000.rkisp: set isp clk = 396000000Hz
+[ 4113.075338] tracker kernel: rkisp rkisp-vir0: first params buf queue
+[ 4113.075404] tracker kernel: rockchip-csi2-dphy1: dphy1, data_rate_mbps 800
+[ 4113.075455] tracker kernel: rockchip-csi2-dphy csi2-dphy1: csi2_dphy_s_stream stream on:1, dphy1, ret 0
+[ 4113.127738] tracker kernel: rkisp rkisp-vir1: first params buf queue
+[ 4113.129797] tracker kernel: rkcif_mipi_lvds: stream[0] start streaming
+[ 4113.129903] tracker kernel: rockchip-mipi-csi2 mipi-csi2: stream on, src_sd: 000000002812e1f0, sd_name:rockchip-csi2-dphy2
+[ 4113.132468] tracker kernel: rockchip-mipi-csi2 mipi-csi2: stream ON
+[ 4113.134985] tracker kernel: rockchip-csi2-dphy2: dphy2, data_rate_mbps 800
+[ 4113.135031] tracker kernel: rockchip-csi2-dphy csi2-dphy2: csi2_dphy_s_stream stream on:1, dphy2, ret 0
+[ 4113.141302] tracker kernel: rkisp-vir0: tx stream:4 lose frame:0, isp state:0x20001 frame:1208
+[ 4122.564741] tracker kernel: rkisp-vir0: MIPI error: packet: 0x01100000
+[ 4122.564956] tracker kernel: rkisp-vir0: MIPI error: packet: 0x01000000
+[ 4122.565048] tracker kernel: rkisp-vir0: MIPI error: packet: 0x01000000
+[ 4122.565059] tracker kernel: rkisp-vir0: MIPI error: packet: 0x01000000
+[ 4122.565067] tracker kernel: rkisp-vir0: MIPI error: packet: 0x01000000
+[ 4122.565075] tracker kernel: rkisp-vir0: MIPI error: packet: 0x01000000
+[ 4122.567156] tracker kernel: rkisp-vir0: MIPI error: packet: 0x00000100
+[ 4197.114634] tracker kernel: rkisp-vir0: MIPI error: packet: 0x01000000
+[ 4197.114789] tracker kernel: rkisp-vir0: MIPI error: packet: 0x01010011
+[ 4197.114830] tracker kernel: rkisp-vir0: MIPI error: packet: 0x01000000
+[ 4197.115305] tracker kernel: rkisp-vir0: MIPI error: packet: 0x01000000
+[ 4197.121975] tracker kernel: rkisp-vir0: MIPI error: packet: 0x00000101
+[ 4197.131240] tracker kernel: rkisp-vir0: MIPI error: packet: 0x00000010
+[ 4318.403051] tracker kernel: rkisp-vir0: MIPI error: packet: 0x01000000
+[ 4318.403746] tracker kernel: rkisp-vir0: MIPI error: packet: 0x00000100
+[ 4560.016991] tracker kernel: rkisp-vir0: MIPI error: packet: 0x01000000
+[ 4560.017090] tracker kernel: rkisp-vir0: MIPI error: packet: 0x01010000
+[ 4560.017542] tracker kernel: rkisp-vir0: MIPI error: packet: 0x01000000
+[ 4560.017730] tracker kernel: rkisp-vir0: MIPI error: packet: 0x00190011
+[ 4560.018323] tracker kernel: rkisp-vir0: MIPI error: packet: 0x00000001
+[ 4560.027560] tracker kernel: rkisp-vir0: MIPI error: packet: 0x00000010
+[ 4560.184694] tracker kernel: rkisp-vir0: MIPI error: packet: 0x01000000
+[ 4560.184834] tracker kernel: rkisp-vir0: MIPI error: packet: 0x01110011
+[ 4560.185535] tracker kernel: rkisp-vir0: MIPI error: packet: 0x01104001
+[ 4560.186021] tracker kernel: rkisp-vir0: MIPI error: packet: 0x00000101
+[ 4560.195248] tracker kernel: rkisp-vir0: MIPI error: packet: 0x00000010
+[ 4560.268922] tracker kernel: rkisp-vir0: MIPI error: packet: 0x00010000
+[ 4560.269018] tracker kernel: rkisp-vir0: MIPI error: packet: 0x01000000
+[ 4560.269747] tracker kernel: rkisp-vir0: MIPI error: packet: 0x00000100
+[ 4680.952186] tracker kernel: rkisp-vir0: MIPI error: packet: 0x01100100
+[ 4681.036034] tracker kernel: rkisp-vir0: MIPI error: packet: 0x01000000
+[ 4681.036173] tracker kernel: rkisp-vir0: MIPI error: packet: 0x01000000
+[ 4681.036214] tracker kernel: rkisp-vir0: MIPI error: packet: 0x05040000
+[ 4681.036712] tracker kernel: rkisp-vir0: MIPI error: packet: 0x01000000
+[ 4681.036884] tracker kernel: rkisp-vir0: MIPI error: packet: 0x01110000
+[ 4681.036921] tracker kernel: rkisp-vir0: MIPI error: packet: 0x01100000
+[ 4681.036953] tracker kernel: rkisp-vir0: MIPI error: packet: 0x01000100
+[ 4681.161165] tracker kernel: mipi-csi2-hw ERR1:0x11000000 (crc,vc: 0) (ecc2) 
+[ 4681.171876] tracker kernel: mipi-csi2-hw ERR2:0xaf00 (ecc,vc: 0 1 2 3) (err id,vc: 1 3) 
+[ 4681.182417] tracker kernel: mipi-csi2-hw ERR1:0x1b001510 (fs/fe mis,vc: 0) (f_seq,vc: 0 2) (err_data,vc: 0) (crc,vc: 0 1 3) (ecc2) 
+[ 4681.193527] tracker kernel: rkcif_mipi_lvds: stream[0], frm0/frm1 end simultaneously,frm id:34108, cnt 1
+[ 4681.205116] tracker kernel: rkcif_mipi_lvds: ERR: multi fs in oneframe in id0, fs_num:0
+[ 4681.222703] tracker kernel: mipi-csi2-hw ERR1:0x11000000 (crc,vc: 0) (ecc2) 
+[ 4681.233403] tracker kernel: mipi-csi2-hw ERR2:0x5500 (ecc,vc: 0 2) (err id,vc: 0 2) 
+[ 4681.244118] tracker kernel: mipi-csi2-hw ERR1:0x15000110 (fs/fe mis,vc: 0) (f_seq,vc: 0) (crc,vc: 0 2) (ecc2) 
+[ 4681.265364] tracker kernel: rkisp-vir0: MIPI error: packet: 0x01000000
+[ 4681.265464] tracker kernel: rkisp-vir0: MIPI error: packet: 0x01000000
+[ 4681.265996] tracker kernel: rkisp-vir0: MIPI error: packet: 0x01100000
+[ 4681.272360] tracker kernel: rkisp-vir0: MIPI error: packet: 0x00000100
+[ 4681.370200] tracker kernel: rkisp-vir0: MIPI error: packet: 0x01110001
+[ 4681.370810] tracker kernel: rkisp-vir0: MIPI error: packet: 0x01110011
+[ 4681.373373] tracker kernel: rkisp-vir0: MIPI error: packet: 0x00000001
+[ 4681.382689] tracker kernel: rkisp-vir0: MIPI error: packet: 0x00000010
+[ 4801.945493] tracker kernel: mipi-csi2-hw ERR1:0x11000000 (crc,vc: 0) (ecc2) 
+[ 4801.956157] tracker kernel: mipi-csi2-hw ERR2:0x1300 (ecc,vc: 0 1) (err id,vc: 0) 
+[ 4801.966792] tracker kernel: mipi-csi2-hw ERR1:0x11001110 (fs/fe mis,vc: 0) (f_seq,vc: 0) (err_data,vc: 0) (crc,vc: 0) (ecc2) 
+[ 4801.978441] tracker kernel: rkcif_mipi_lvds: ERROR: csi bandwidth lack, intstat:0x80003, lastline:0x245, cnt 1
+[ 4802.114070] tracker kernel: mipi-csi2-hw ERR2:0x100 (ecc,vc: 0) 
+[ 4802.124743] tracker kernel: mipi-csi2-hw ERR1:0x17001110 (fs/fe mis,vc: 0) (f_seq,vc: 0) (err_data,vc: 0) (crc,vc: 0 1 2) (ecc2) 
+[ 4802.135800] tracker kernel: mipi-csi2-hw ERR2:0xff00 (ecc,vc: 0 1 2 3) (err id,vc: 0 1 2 3) 
+[ 4802.197719] tracker kernel: mipi-csi2-hw ERR1:0x11000000 (crc,vc: 0) (ecc2) 
+[ 4802.208559] tracker kernel: mipi-csi2-hw ERR2:0x1900 (ecc,vc: 0 3) (err id,vc: 0) 
+[ 4802.219147] tracker kernel: mipi-csi2-hw ERR1:0x19000110 (fs/fe mis,vc: 0) (f_seq,vc: 0) (crc,vc: 0 3) (ecc2) 
+[ 5018.663849] tracker kernel: rockchip-csi2-dphy csi2-dphy1: csi2_dphy_s_stream_stop stream stop, dphy1
+[ 5018.663927] tracker kernel: rockchip-csi2-dphy csi2-dphy1: csi2_dphy_s_stream stream on:0, dphy1, ret 0
+[ 5019.193064] tracker kernel: rkisp-vir0: rkisp_isp_sd_s_stream wait timeout, mode:4 state:0x20001
+[ 5019.194235] tracker kernel: rkcif_mipi_lvds: stream[0] start stopping, total mode 0x1, cur 0x1
+[ 5019.194344] tracker kernel: rockchip-mipi-csi2 mipi-csi2: stream off, src_sd: 000000002812e1f0, sd_name:rockchip-csi2-dphy2
+[ 5019.205171] tracker kernel: rockchip-mipi-csi2 mipi-csi2: stream OFF
+[ 5019.215823] tracker kernel: rockchip-csi2-dphy csi2-dphy2: csi2_dphy_s_stream_stop stream stop, dphy2
+[ 5019.215885] tracker kernel: rockchip-csi2-dphy csi2-dphy2: csi2_dphy_s_stream stream on:0, dphy2, ret 0
+[ 5019.225405] tracker kernel: rkcif_mipi_lvds: stream[0] stopping finished, dma_en 0x0
