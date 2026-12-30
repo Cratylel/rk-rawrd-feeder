@@ -2,3 +2,4 @@
 /camtest
 *.nv12
 __pycache__/
+logs/
