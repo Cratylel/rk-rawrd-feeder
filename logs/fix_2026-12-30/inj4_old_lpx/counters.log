@@ -1,9 +1,0 @@
-2302.13 iommu_irq=+0 raw_dummy:0 bufcnt:6 load=0.98
-2303.37 iommu_irq=+0 raw_dummy:0 bufcnt:6 load=0.98
-2304.60 iommu_irq=+0 raw_dummy:0 bufcnt:6 load=0.98
-2305.82 iommu_irq=+0 raw_dummy:0 bufcnt:6 load=0.98
-2307.08 iommu_irq=+0 raw_dummy:0 bufcnt:6 load=0.99
-2308.30 iommu_irq=+0 raw_dummy:0 bufcnt:5 load=0.99
-2309.53 iommu_irq=+0 raw_dummy:0 bufcnt:6 load=0.99
-2310.75 iommu_irq=+0 raw_dummy:0 bufcnt:6 load=0.99
-2311.91 iommu_irq=+0  load=0.91

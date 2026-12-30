@@ -1,6 +1,0 @@
-mode=none secs=10 app_rc=0 storm=0 iommu_irqs_now=0
-scans=0 mipi_err=77 page_faults=0 vb2_warn=0 timeouts=2
-overruns=13 stalls=0 max_raw_dummy=0
-resets:   injections=33
-[2260.255] vir0: stream stop (frames=865 gaps=89 seqback=89 drops=0 err=0 overruns=13 stalls=0 restarts=0)
-[2260.288] vir1: stream stop (frames=935 gaps=0 seqback=0 drops=0 err=0 overruns=0 stalls=0 restarts=0)
