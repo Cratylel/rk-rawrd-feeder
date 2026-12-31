@@ -173,6 +173,7 @@ void ae_step(void)
 		}
 		if (!O.ae) continue;
 		if (!O.sync) { if (valid) ae_apply(c, m.lin, m.clip, target, 0); continue; }
+		if (c->stalled) continue;   /* it won't report; the others still need their exposure */
 		if (!valid) return;   /* synchronized: decide once, on the average, when every running camera has reported */
 		lin += m.lin; clip += m.clip; n++;
 		if (!first) first = c;

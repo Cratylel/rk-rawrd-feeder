@@ -729,9 +729,13 @@ static int cam_start(struct cam *c)
 	if (O.mode == MODE_READBACK) {
 		t = OUT;
 		if (TRY(c, c->rd, VIDIOC_STREAMON, &t) < 0) return -1;
-		if (q_cap_all(c) < 0) return -1;
 		t = CAP;
-		if (TRY(c, c->cap, VIDIOC_STREAMON, &t) < 0) return -1;   /* direct: waits for the app's STREAMON to finish */
+		if (q_cap_all(c) < 0 || TRY(c, c->cap, VIDIOC_STREAMON, &t) < 0) {   /* direct: waits for the app's STREAMON to finish */
+			/* cif: the node may be lost since a failed reset, or the sensor not answer right now. The driver announces the
+			 * stream only once, so go on: check_stall() reopens the node until frames come. */
+			if (!c->c->cif) return -1;
+			flog(L_WARN, c, "raw capture did not start, retrying");
+		}
 	}
 	c->last_cap_ms = now_ms();
 	c->streaming = 1;
@@ -1210,6 +1214,7 @@ int main(int argc, char **argv)
 	if (reinit) {
 		char n[12];
 		int k = getenv("RK_FEEDER_REINIT") ? atoi(getenv("RK_FEEDER_REINIT")) + 1 : 1;
+		for (int i = 0; i < ncam; i++) if (C[i].nlat) k = 1;   /* the ISP has worked since the last one: count anew */
 		if (k > MAX_REINIT) { flog(L_ERR, NULL, "the ISP is still wedged after %d re-initializations, giving up", MAX_REINIT); return 75; }
 		snprintf(n, sizeof(n), "%d", k);
 		setenv("RK_FEEDER_REINIT", n, 1);

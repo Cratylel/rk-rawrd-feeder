@@ -71,7 +71,7 @@ struct file { int kind, cam, used; struct q q; };
 static struct file F[1024];
 static pthread_mutex_t K = PTHREAD_MUTEX_INITIALIZER;
 static struct { int ev[8], nev; int session, sensor_on, params_ok; int exp, gain, vb; int seq; double trig[8]; int nt; int id; } S[2];
-static int isp_wedged, wedge_rd, stuck_ioctl, i2c_dead, link_on = 1, ispver = 5, execs, params_seen, no_sensor1, bayer, light = 0;
+static int isp_wedged, wedge_rd, stuck_ioctl, i2c_dead, link_on = 1, ispver = 5, execs, params_seen, no_sensor1, bayer, light = 0, cif_dead;
 static struct isp21_isp_params_cfg last_params;
 static struct { int fd; unsigned char *m; } DB[64]; static int ndb;
 
@@ -104,6 +104,7 @@ static int m_open(const char *p, int fl, ...)
 	if (strncmp(p, "/dev/", 5)) return open(p, fl);
 	for (unsigned i = 0; i < sizeof(NODE) / sizeof(NODE[0]); i++) {
 		if (strcmp(p + 5, NODE[i].p)) continue;
+		if (cif_dead && NODE[i].kind == K_CAP && NODE[i].cam == 1) { errno = EREMOTEIO; return -1; }   /* opening powers the sensor up over I2C */
 		int fd = memfd_create("sim", MFD_CLOEXEC);
 		if (NODE[i].kind == K_PARAMS && ftruncate(fd, 4 * 12288)) return -1;
 		pthread_mutex_lock(&K);
@@ -156,7 +157,7 @@ static int queue_ioctl(struct file *f, unsigned long rq, void *a)
 		memmove(q->done, q->done + 1, --q->nd * sizeof(int));
 		q->st[i] = 0; b->index = i; b->sequence = q->seq[i]; b->timestamp = q->ts[i]; b->flags = 0;
 		return 0; }
-	case VIDIOC_STREAMON: q->on = 1; return 0;
+	case VIDIOC_STREAMON: if (cif_dead && f->kind == K_CAP && f->cam == 1) return err(EREMOTEIO); q->on = 1; return 0;
 	case VIDIOC_STREAMOFF: q->on = 0; q->nf = q->nd = 0; memset(q->st, 0, sizeof(q->st)); if (f->kind == K_RD) S[f->cam].nt = 0; return 0;
 	}
 	return err(ENOTTY);
@@ -416,6 +417,29 @@ static void t_recovery(void)
 	app(0); quit();
 }
 
+/* The cif sensor drops off the I2C bus, so its capture node can't be reopened, and the app restarts its stream meanwhile. */
+static void t_cif_reopen(void)
+{
+	boot("--fps 60");
+	app(1); usleep(400000);
+	cif_dead = 1; S[1].sensor_on = 0; usleep(1200000);
+	CHECK(val(1, "restarts") >= 2, "%s", out);
+	app(0); cif_dead = 0; app(1); usleep(1500000);
+	CHECK(val(1, "fps") > 50, "cam1 dead although its sensor is back: %s", out);
+	app(0); quit();
+}
+/* It does not answer when the app starts, but shortly after. */
+static void t_cif_start(void)
+{
+	boot("--fps 60");
+	cif_dead = 1; app(1); usleep(400000);
+	CHECK(val(0, "fps") > 50, "%s", out);
+	CHECK(!ctl("health") && !strncmp(out, "degraded", 8), "%s", out);
+	cif_dead = 0; usleep(1500000);
+	CHECK(val(1, "fps") > 50, "cam1 dead although its sensor is back: %s", out);
+	app(0); quit();
+}
+
 /* direct camera: the writer runs to the end of a buffer it owns and stops delivering */
 static void t_runaway(void)
 {
@@ -448,6 +472,17 @@ static void t_wedge(void)   /* expects exit code 99: re-exec */
 	CHECK(0, "no re-exec");
 }
 
+/* Five re-inits in the past, each of which helped, are no reason to give up on the next wedge... */
+static void t_wedge_again(void) { setenv("RK_FEEDER_REINIT", "5", 1); t_wedge(); }
+/* ...five in a row that did not help are. */
+static void t_wedge_hopeless(void)
+{
+	setenv("RK_FEEDER_REINIT", "5", 1);
+	wedge_rd = 1; boot("--fps 60");
+	app(1); usleep(6500000); app(0); usleep(7000000);
+	CHECK(g_rc == 75, "exit code %d", g_rc);
+}
+
 static void t_ae(void)
 {
 	light = 2000;
@@ -463,6 +498,21 @@ static void t_ae(void)
 	lvl = light * 1e-5 * S[0].exp * S[0].gain / 959;
 	CHECK(fabs(log2(lvl / 0.15)) < 0.25 || (S[0].exp == 1825 && S[0].gain == 248), "level %.3f (exp %d gain %d)", lvl, S[0].exp, S[0].gain);
 	CHECK(!ctl("set ae off") && !ctl("set exposure 500") && S[1].exp == 500, "%s", out);
+	app(0); quit();
+}
+
+/* one camera stops delivering: the other one still needs its exposure controlled */
+static void t_ae_stall(void)
+{
+	light = 2000;
+	boot("--fps 60 --exposure 100 --gain 16 --ae --ae-target 110 --sync-exposure");
+	app(1); usleep(3000000);
+	S[1].sensor_on = 0; usleep(500000);
+	light = 400; usleep(4000000);
+	double lvl = light * 1e-5 * S[0].exp * S[0].gain / 959;
+	CHECK(fabs(log2(lvl / 0.15)) < 0.25, "AE stuck at level %.3f (exp %d gain %d)", lvl, S[0].exp, S[0].gain);
+	S[1].sensor_on = 1; usleep(2000000);
+	CHECK(S[1].exp == S[0].exp && S[1].gain == S[0].gain, "not in step");
 	app(0); quit();
 }
 
@@ -555,8 +605,10 @@ int main(int argc, char **argv)
 {
 	static const struct { const char *n; void (*f)(void); int rc; } T_[] = {
 		{ "raw sampling", t_measure, 0 }, { "AE convergence", t_ae_sim, 0 }, { "IQ files", t_iq, 0 },
-		{ "sessions, IPC, params, sync", t_basic, 0 }, { "sensor stall, readback stall", t_recovery, 0 }, { "runaway writer", t_runaway, 0 },
-		{ "wedged ISP -> re-init", t_wedge, 99 }, { "AE closed loop, two cameras", t_ae, 0 }, { "watchdog", t_wdog, 70 }, { "ioctl timeout", t_timeout, 0 },
+		{ "sessions, IPC, params, sync", t_basic, 0 }, { "sensor stall, readback stall", t_recovery, 0 }, { "cif capture lost, app restarts", t_cif_reopen, 0 },
+		{ "cif sensor dead at stream start", t_cif_start, 0 }, { "runaway writer", t_runaway, 0 },
+		{ "wedged ISP -> re-init", t_wedge, 99 }, { "wedged ISP again after five good re-inits", t_wedge_again, 99 },
+		{ "wedged ISP, re-inits do not help", t_wedge_hopeless, 0 }, { "AE closed loop, two cameras", t_ae, 0 }, { "AE with one camera stalled", t_ae_stall, 0 }, { "watchdog", t_wdog, 70 }, { "ioctl timeout", t_timeout, 0 },
 		{ "one sensor missing", t_single, 0 }, { "--cam 1", t_cam1, 0 }, { "unsupported ISP", t_isp, 0 }, { "colour sensor, AWB", t_bayer, 0 } };
 	int bad = 0;
 	for (unsigned i = 0; i < sizeof(T_) / sizeof(T_[0]); i++) {
