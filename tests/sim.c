@@ -501,6 +501,21 @@ static void t_ae(void)
 	app(0); quit();
 }
 
+/* one camera stops delivering: the other one still needs its exposure controlled */
+static void t_ae_stall(void)
+{
+	light = 2000;
+	boot("--fps 60 --exposure 100 --gain 16 --ae --ae-target 110 --sync-exposure");
+	app(1); usleep(3000000);
+	S[1].sensor_on = 0; usleep(500000);
+	light = 400; usleep(4000000);
+	double lvl = light * 1e-5 * S[0].exp * S[0].gain / 959;
+	CHECK(fabs(log2(lvl / 0.15)) < 0.25, "AE stuck at level %.3f (exp %d gain %d)", lvl, S[0].exp, S[0].gain);
+	S[1].sensor_on = 1; usleep(2000000);
+	CHECK(S[1].exp == S[0].exp && S[1].gain == S[0].gain, "not in step");
+	app(0); quit();
+}
+
 static void t_wdog(void) { boot("--fps 60 --watchdog 5 --test-hooks"); app(1); ctl("test hang 20000 0"); usleep(12000000); CHECK(0, "still alive"); }   /* expects 70 */
 
 static void t_timeout(void)
@@ -593,7 +608,7 @@ int main(int argc, char **argv)
 		{ "sessions, IPC, params, sync", t_basic, 0 }, { "sensor stall, readback stall", t_recovery, 0 }, { "cif capture lost, app restarts", t_cif_reopen, 0 },
 		{ "cif sensor dead at stream start", t_cif_start, 0 }, { "runaway writer", t_runaway, 0 },
 		{ "wedged ISP -> re-init", t_wedge, 99 }, { "wedged ISP again after five good re-inits", t_wedge_again, 99 },
-		{ "wedged ISP, re-inits do not help", t_wedge_hopeless, 0 }, { "AE closed loop, two cameras", t_ae, 0 }, { "watchdog", t_wdog, 70 }, { "ioctl timeout", t_timeout, 0 },
+		{ "wedged ISP, re-inits do not help", t_wedge_hopeless, 0 }, { "AE closed loop, two cameras", t_ae, 0 }, { "AE with one camera stalled", t_ae_stall, 0 }, { "watchdog", t_wdog, 70 }, { "ioctl timeout", t_timeout, 0 },
 		{ "one sensor missing", t_single, 0 }, { "--cam 1", t_cam1, 0 }, { "unsupported ISP", t_isp, 0 }, { "colour sensor, AWB", t_bayer, 0 } };
 	int bad = 0;
 	for (unsigned i = 0; i < sizeof(T_) / sizeof(T_[0]); i++) {
