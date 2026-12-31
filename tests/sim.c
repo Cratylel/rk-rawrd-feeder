@@ -472,6 +472,17 @@ static void t_wedge(void)   /* expects exit code 99: re-exec */
 	CHECK(0, "no re-exec");
 }
 
+/* Five re-inits in the past, each of which helped, are no reason to give up on the next wedge... */
+static void t_wedge_again(void) { setenv("RK_FEEDER_REINIT", "5", 1); t_wedge(); }
+/* ...five in a row that did not help are. */
+static void t_wedge_hopeless(void)
+{
+	setenv("RK_FEEDER_REINIT", "5", 1);
+	wedge_rd = 1; boot("--fps 60");
+	app(1); usleep(6500000); app(0); usleep(7000000);
+	CHECK(g_rc == 75, "exit code %d", g_rc);
+}
+
 static void t_ae(void)
 {
 	light = 2000;
@@ -581,7 +592,8 @@ int main(int argc, char **argv)
 		{ "raw sampling", t_measure, 0 }, { "AE convergence", t_ae_sim, 0 }, { "IQ files", t_iq, 0 },
 		{ "sessions, IPC, params, sync", t_basic, 0 }, { "sensor stall, readback stall", t_recovery, 0 }, { "cif capture lost, app restarts", t_cif_reopen, 0 },
 		{ "cif sensor dead at stream start", t_cif_start, 0 }, { "runaway writer", t_runaway, 0 },
-		{ "wedged ISP -> re-init", t_wedge, 99 }, { "AE closed loop, two cameras", t_ae, 0 }, { "watchdog", t_wdog, 70 }, { "ioctl timeout", t_timeout, 0 },
+		{ "wedged ISP -> re-init", t_wedge, 99 }, { "wedged ISP again after five good re-inits", t_wedge_again, 99 },
+		{ "wedged ISP, re-inits do not help", t_wedge_hopeless, 0 }, { "AE closed loop, two cameras", t_ae, 0 }, { "watchdog", t_wdog, 70 }, { "ioctl timeout", t_timeout, 0 },
 		{ "one sensor missing", t_single, 0 }, { "--cam 1", t_cam1, 0 }, { "unsupported ISP", t_isp, 0 }, { "colour sensor, AWB", t_bayer, 0 } };
 	int bad = 0;
 	for (unsigned i = 0; i < sizeof(T_) / sizeof(T_[0]); i++) {

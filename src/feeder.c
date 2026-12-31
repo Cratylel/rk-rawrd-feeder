@@ -1214,6 +1214,7 @@ int main(int argc, char **argv)
 	if (reinit) {
 		char n[12];
 		int k = getenv("RK_FEEDER_REINIT") ? atoi(getenv("RK_FEEDER_REINIT")) + 1 : 1;
+		for (int i = 0; i < ncam; i++) if (C[i].nlat) k = 1;   /* the ISP has worked since the last one: count anew */
 		if (k > MAX_REINIT) { flog(L_ERR, NULL, "the ISP is still wedged after %d re-initializations, giving up", MAX_REINIT); return 75; }
 		snprintf(n, sizeof(n), "%d", k);
 		setenv("RK_FEEDER_REINIT", n, 1);
